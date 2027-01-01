@@ -13,7 +13,7 @@ as $P$ tends to infinity, uniformly in $G$. The Lean theorem
 [`TripleSums.sharp_triple_minimum`](TripleSums/Main.lean) gives both inequalities
 with the same threshold for each positive $\varepsilon$.
 
-The proof is written up in [PAPER.md](PAPER.md) ([PDF](no-unique-triple-sums.pdf)), by Mark Watson.
+The proof is written up in [PAPER.md](PAPER.md) ([PDF](no-unique-triple-sums.pdf)), by Mark Watson ([doi:10.5281/zenodo.25875356](https://doi.org/10.5281/zenodo.25875356)).
 
 ## Reading the proof
 
